@@ -1,11 +1,11 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "cloud_lift",
+	"name": "Cloud Lift",
 	"version": "1.0.0",
 	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"description": "Automatically backup your Obsidian vault to CloudFlare R2",
+	"author": "Mason Stallmo",
+	"authorUrl": "https://mstallmo.com",
+	"fundingUrl": "https://mstallmo.com/pricing",
 	"isDesktopOnly": false
 }
